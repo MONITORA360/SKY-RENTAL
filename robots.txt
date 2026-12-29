@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://TU-USUARIO.github.io/sky-rental/sitemap.xml
+Sitemap: https://monitora360.github.io/SKY-RENTAL/sitemap.xml
